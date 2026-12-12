@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contate-me</title>
+  <link rel="stylesheet" href="pages.css" />
+</head>
+<body>
+  <section class="panel">
+    <div class="form-box">
+      <h2>Contate-me!</h2>
+      <form id="contato-form" novalidate>
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required autocomplete="name" />
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required autocomplete="email" />
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem..." required></textarea>
+
+        <button type="submit">Enviar Mensagem</button>
+      </form>
+      <p class="form-note">Abre seu e-mail com a mensagem pronta para envio.</p>
+    </div>
+  </section>
+  <script>
+    document.getElementById("contato-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const nome = document.getElementById("nome").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const mensagem = document.getElementById("mensagem").value.trim();
+      if (!nome || !email || !mensagem) return;
+
+      const subject = encodeURIComponent(`Contato pelo currículo — ${nome}`);
+      const body = encodeURIComponent(
+        `Nome: ${nome}\nE-mail: ${email}\n\nMensagem:\n${mensagem}`
+      );
+      window.location.href = `mailto:contato@seudominio.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>

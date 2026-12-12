@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Currículo de Lucas Andrade — Web Designer Freelancer. Sobre, formação, habilidades, cursos e contato." />
+  <meta name="theme-color" content="#0b0d12" />
+  <title>Vagner · Currículo</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <link rel="stylesheet" href="css.css" />
+</head>
+<body>
+  <div id="app">
+    <aside class="sidebar" aria-label="Navegação do currículo">
+      <ul class="chat-list">
+        <li class="chat-item active">
+          <div class="icon-chat">
+            <a href="sobre.html" target="conteudo" title="Sobre mim" aria-label="Sobre mim" aria-current="page">
+              <i class="fas fa-user" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="chat-info">
+            <div class="chat-name">Sobre mim</div>
+            <div class="chat-last-message">Resumo pessoal</div>
+          </div>
+        </li>
+        <li class="chat-item">
+          <div class="icon-chat">
+            <a href="dados.html" target="conteudo" title="Dados de contato" aria-label="Dados de contato">
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="chat-info">
+            <div class="chat-name">Dados</div>
+            <div class="chat-last-message">Meus contatos</div>
+          </div>
+        </li>
+        <li class="chat-item">
+          <div class="icon-chat">
+            <a href="contate.html" target="conteudo" title="Contate-me" aria-label="Contate-me">
+              <i class="fas fa-location-dot" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="chat-info">
+            <div class="chat-name">Contate-me!</div>
+            <div class="chat-last-message">Envie uma mensagem</div>
+          </div>
+        </li>
+        <li class="chat-item">
+          <div class="icon-chat">
+            <a href="formacao.html" target="conteudo" title="Formação" aria-label="Formação">
+              <i class="fas fa-user-graduate" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="chat-info">
+            <div class="chat-name">Formação</div>
+            <div class="chat-last-message">Minha educação</div>
+          </div>
+        </li>
+        <li class="chat-item">
+          <div class="icon-chat">
+            <a href="habilidades.html" target="conteudo" title="Habilidades" aria-label="Habilidades">
+              <i class="fas fa-trophy" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="chat-info">
+            <div class="chat-name">Habilidades</div>
+            <div class="chat-last-message">Minhas skills</div>
+          </div>
+        </li>
+        <li class="chat-item">
+          <div class="icon-chat">
+            <a href="cursos.html" target="conteudo" title="Cursos" aria-label="Cursos">
+              <i class="fas fa-star" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="chat-info">
+            <div class="chat-name">Cursos</div>
+            <div class="chat-last-message">Cursos realizados</div>
+          </div>
+        </li>
+      </ul>
+    </aside>
+    <main class="chat-window">
+      <section class="chat-messages">
+        <iframe name="conteudo" id="conteudo" src="sobre.html" title="Conteúdo do currículo"></iframe>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
